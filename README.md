@@ -1,9 +1,7 @@
 # MonitorIt: monitoring my web app on Azure
 
 I monitor a live web app with Azure Monitor and Log Analytics: its logs and metrics are collected, queried with KQL, shown on a dashboard, and an alert emails me when it starts failing.
-![My dashboard](<img width="1879" height="1173" alt="dashboard" src="https://github.com/user-attachments/assets/3adf893f-d109-4291-bc79-b5d9b9e6c3ba" />)
-
-<img width="1879" height="1173" alt="dashboard" src="https://github.com/user-attachments/assets/6d6ce1d3-0953-4e1e-afd3-6455935e6dcf" />
+![My dashboard](docs/dashboard.png)
 
 ## What I built
 - A small Node.js web app on Azure App Service (app/), deployed with az webapp create and az webapp deploy
