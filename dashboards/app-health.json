@@ -1,0 +1,74 @@
+{
+  "extendedLocation": null,
+  "id": "/subscriptions/4e440376-2699-471b-8108-506c9b33fffb/resourceGroups/rg-monitorit/providers/Microsoft.Portal/dashboards/app-health",
+  "identity": null,
+  "kind": null,
+  "location": "swedencentral",
+  "managedBy": null,
+  "name": "app-health",
+  "plan": null,
+  "properties": {
+    "lenses": [
+      {
+        "order": 0,
+        "parts": [
+          {
+            "metadata": {
+              "inputs": [
+                {
+                  "name": "options",
+                  "value": {
+                    "chart": {
+                      "metrics": [
+                        {
+                          "aggregationType": 1,
+                          "metricVisualization": {
+                            "displayName": "Http Server Errors"
+                          },
+                          "name": "Http5xx",
+                          "namespace": "microsoft.web/sites",
+                          "resourceMetadata": {
+                            "id": "/subscriptions/4e440376-2699-471b-8108-506c9b33fffb/resourceGroups/rg-monitorit/providers/Microsoft.Web/sites/monitorit-Berenice2425",
+                            "resourceGroup": "rg-monitorit"
+                          }
+                        }
+                      ],
+                      "title": "HTTP 5xx Errors - monitorit-Berenice2425",
+                      "visualization": {
+                        "chartType": 2
+                      }
+                    }
+                  }
+                }
+              ],
+              "type": "Extension/HubsExtension/PartType/MonitorChartPart"
+            },
+            "position": {
+              "colSpan": 6,
+              "rowSpan": 4,
+              "x": 0,
+              "y": 0
+            }
+          }
+        ]
+      }
+    ],
+    "metadata": {
+      "model": {
+        "timeRange": {
+          "type": "MsPortalFx.Composition.Configuration.ValueTypes.TimeRange",
+          "value": {
+            "relative": {
+              "duration": 24,
+              "timeUnit": 1
+            }
+          }
+        }
+      }
+    }
+  },
+  "resourceGroup": "rg-monitorit",
+  "sku": null,
+  "tags": null,
+  "type": "Microsoft.Portal/dashboards"
+}
