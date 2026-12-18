@@ -2,7 +2,9 @@
 
 I monitor a live web app with Azure Monitor and Log Analytics: its logs and metrics are collected, queried with KQL, shown on a dashboard, and an alert emails me when it starts failing.
 
-![My dashboard][view](https://portal.azure.com/#@bcvicyahoo.onmicrosoft.com/dashboard/private/dbfdae5d-9a1e-4cd8-9a5a-7c7f6282c040)                                                                                          <img width="432" height="383" alt="image" src="https://github.com/user-attachments/assets/b3e29da4-ab80-4957-8c8c-bca14234bd85" />
+![My dashboard][view](https://portal.azure.com/#@bcvicyahoo.onmicrosoft.com/dashboard/private/dbfdae5d-9a1e-4cd8-9a5a-7c7f6282c040)                                                                                      
+
+<img width="432" height="383" alt="image" src="https://github.com/user-attachments/assets/b3e29da4-ab80-4957-8c8c-bca14234bd85" />
 
 
 ## What I built
