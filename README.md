@@ -29,7 +29,7 @@ export EMAIL=you@example.com
 bash infra/alert.sh
 ```
 
-## What I learned
+## JOBS DONE
 
 ### 1. Azure Monitoring & Observability Architecture                                                               
                                                                                                                    
